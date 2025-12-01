@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="women.css">
+</head>
+<body>
+
+   <!-- Navbar -->
+ <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand text-light" href="#">
+        <img src="logo.jpeg" alt="" width="100" height="80">
+        Trendify - Fashion Store
+      </a>
+      <button class="navbar-toggler" aria-expanded="false" >
+      </button>
+
+      <div class="navbar-collapse">
+        <ul class="navbar-nav mx-auto">
+          
+            <a id="navbar" class="nav-link active text-light" href="home.html">Home</a>
+            
+          <li class="dropdown">
+            <a id="navbar" class="nav-link dropdown-toggle text-light" href="Mens.html" data-bs-toggle="dropdown">Mens</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item " href="Mens.html">Mens Collections</a></li>
+              <li><a class="dropdown-item " href="jeans.html">Jeans</a></li>
+              <li><a class="dropdown-item " href="sweatshirts.html">sweatshirts</a></li>
+              <li><a class="dropdown-item " href="trousers.html">Trousers</a></li>
+            </ul>
+          </li>
+
+          <li class="dropdown">
+            <a id="navbar" class="nav-link dropdown-toggle text-light" href="womens.html" data-bs-toggle="dropdown">Womens</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item " href="womens.html">Womens Collections</a></li>
+              <li><a class="dropdown-item " href="jacket.html">Jackets</a></li>
+              <li><a class="dropdown-item " href="frock.html">Frock</a></li>
+              <li><a class="dropdown-item " href="sharara.html">Sharara</a></li>
+            </ul>
+          </li>
+         
+            <a id="navbar" class="nav-link text-light" href="About.html">About Us</a>  
+        </ul>
+
+
+        <form class="d-flex">
+          <input class="form-control me-2" placeholder="Search">
+          <button class="btn btn-outline-danger btn-light bg-danger  text-light">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- End Navbar -->
+
+   <!-- 1st card -->
+      <div class="container">
+        <div class="row">
+      <div class="col-3 pt-3">
+        <div class="card" style="width: 18rem;">
+          <img
+            src="https://indusrobe.com/cdn/shop/files/fleece-dark-blue-hoodie-for-women-indusrobe-1.jpg?v=1714115451&width=600"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Turbo Cozy Imported Sherpa-Lined Hoodie</h5>
+            <p class="card-text">Rs.4,350.00 PKR <del class="price">Rs.6,550.00</del> Sale</p>
+               <button class="btn btn-light" id="btn">M</button>
+           <button class="btn btn-light" id="btn">L</button>
+           <button class="btn btn-light" id="btn">XL</button>
+           <button class="btn btn-light" id="btn">XXL</button>
+            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 1 -->
+      <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel1">Order Form</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+              <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label>Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label>Mobile</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label for="address1" class="form-label">Address</label>
+                  <textarea class="form-control" id="address1" rows="3" required></textarea>
+                </div>
+                <div class="mb-3">
+                  <label for="city1" class="form-label">City</label>
+                  <input type="text" class="form-control" id="city1" required>
+                </div>
+                <div class="mb-3">
+                  <label for="pincode1" class="form-label">City Code</label>
+                  <input type="text" class="form-control" id="pincode1" required>
+                </div>
+                <button class="btn btn-secondary">Cancel</button>
+                <button type="button" class="btn btn-success confirm-btn">Purchase</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 1st card end  -->
+
+
+
+      <!-- 2nd card -->
+      <div class="col-3 pt-3">
+        <div class="card" style="width: 18rem;">
+          <img
+            src="https://img.vitkac.com/uploads/product_thumb/BLUZA%20SW0053FA%20A2M41I-ECRU/up/3.jpg"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Buy Blue Sweatshirt & Hoodies for Women</h5>
+            <p class="card-text">Rs.6,350.00 PKR <del class="price">Rs.8,599.00</del> Sale</p>
+               <button class="btn btn-light" id="btn">M</button>
+           <button class="btn btn-light" id="btn">L</button>
+           <button class="btn btn-light" id="btn">XL</button>
+           <button class="btn btn-light" id="btn">XXL</button>
+            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 1 -->
+      <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel1">Order Form</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+             <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label>Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label>Mobile</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label for="address1" class="form-label">Address</label>
+                  <textarea class="form-control" id="address1" rows="3" required></textarea>
+                </div>
+                <div class="mb-3">
+                  <label for="city1" class="form-label">City</label>
+                  <input type="text" class="form-control" id="city1" required>
+                </div>
+                <div class="mb-3">
+                  <label for="pincode1" class="form-label">City Code</label>
+                  <input type="text" class="form-control" id="pincode1" required>
+                </div>
+                <button class="btn btn-secondary">Cancel</button>
+                <button type="button" class="btn btn-success confirm-btn">Purchase</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 2nd card end  -->
+
+
+
+      <!-- 3rd card -->
+      <div class="col-3 pt-3">
+        <div class="card" style="width: 18rem;">
+          <img
+            src="https://www.stylebysavina.com/wp-content/uploads/2023/08/hoodie-outfit-ideas-for-women.jpg"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title"> Chic Hoodie Outfits For A Cool Stylish Look </h5>
+            <p class="card-text">Rs.9,350.00 PKR <del class="price">Rs.12,119.00</del> Sale</p>
+               <button class="btn btn-light" id="btn">M</button>
+           <button class="btn btn-light" id="btn">L</button>
+           <button class="btn btn-light" id="btn">XL</button>
+           <button class="btn btn-light" id="btn">XXL</button>
+            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 1 -->
+      <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel1">Order Form</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+             <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label>Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label>Mobile</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label for="address1" class="form-label">Address</label>
+                  <textarea class="form-control" id="address1" rows="3" required></textarea>
+                </div>
+                <div class="mb-3">
+                  <label for="city1" class="form-label">City</label>
+                  <input type="text" class="form-control" id="city1" required>
+                </div>
+                <div class="mb-3">
+                  <label for="pincode1" class="form-label">City Code</label>
+                  <input type="text" class="form-control" id="pincode1" required>
+                </div>
+                <button class="btn btn-secondary">Cancel</button>
+                <button type="button" class="btn btn-success confirm-btn">Purchase</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 3rd card end  -->
+
+
+      <!-- 4rth card -->
+      <div class="col-3 pt-3">
+        <div class="card" style="width: 18rem;">
+          <img
+            src="https://jemiol.com/16197-large_default/velour-light-gray-women-s-hoodie.jpg"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Grey Hoodie Fall Fashion Outfit </h5>
+            <p class="card-text">Rs.5,990.00 PKR <del class="price">Rs.8,699.00</del> Sale</p>
+               <button class="btn btn-light" id="btn">M</button>
+           <button class="btn btn-light" id="btn">L</button>
+           <button class="btn btn-light" id="btn">XL</button>
+           <button class="btn btn-light" id="btn">XXL</button>
+            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 1 -->
+      <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel1">Order Form</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+             <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label>Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label>Mobile</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label for="address1" class="form-label">Address</label>
+                  <textarea class="form-control" id="address1" rows="3" required></textarea>
+                </div>
+                <div class="mb-3">
+                  <label for="city1" class="form-label">City</label>
+                  <input type="text" class="form-control" id="city1" required>
+                </div>
+                <div class="mb-3">
+                  <label for="pincode1" class="form-label">City Code</label>
+                  <input type="text" class="form-control" id="pincode1" required>
+                </div>
+                <button class="btn btn-secondary">Cancel</button>
+                <button type="button" class="btn btn-success confirm-btn">Purchase</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 4rth card end  -->
+
+
+
+     <!-- 1st card -->
+      <div class="container">
+        <div class="row">
+      <div class="col-3 pt-3">
+        <div class="card" style="width: 18rem;">
+          <img
+            src="https://turbobrandsfactory.com/cdn/shop/files/1_d008144b-d28d-486c-9bde-2acdc3a2cf2f.jpg?v=1753513789&width=1500"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Turbo Cozy Imported Sherpa-Lined Hoodie</h5>
+            <p class="card-text">Rs.5,350.00 PKR <del class="price">Rs.6,944.00</del> Sale</p>
+               <button class="btn btn-light" id="btn">M</button>
+           <button class="btn btn-light" id="btn">L</button>
+           <button class="btn btn-light" id="btn">XL</button>
+           <button class="btn btn-light" id="btn">XXL</button>
+            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 1 -->
+      <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel1">Order Form</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label>Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label>Mobile</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label for="address1" class="form-label">Address</label>
+                  <textarea class="form-control" id="address1" rows="3" required></textarea>
+                </div>
+                <div class="mb-3">
+                  <label for="city1" class="form-label">City</label>
+                  <input type="text" class="form-control" id="city1" required>
+                </div>
+                <div class="mb-3">
+                  <label for="pincode1" class="form-label">City Code</label>
+                  <input type="text" class="form-control" id="pincode1" required>
+                </div>
+                <button class="btn btn-secondary">Cancel</button>
+                <button type="button" class="btn btn-success confirm-btn">Purchase</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 1st card end  -->
+
+
+
+      <!-- 2nd card -->
+      <div class="col-3 pt-3">
+        <div class="card" style="width: 18rem;">
+          <img
+            src="https://turbobrandsfactory.com/cdn/shop/files/1_ab368115-bef8-4de3-9b00-4975f6c44a4a.jpg?v=1731334685&width=1500"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Turbo Cozy Imported Sherpa-Lined Hoodie</h5>
+            <p class="card-text">Rs.4,350.00 PKR <del class="price">Rs.6,644.00</del> Sale</p>
+                <button class="btn btn-light" id="btn">M</button>
+           <button class="btn btn-light" id="btn">L</button>
+           <button class="btn btn-light" id="btn">XL</button>
+           <button class="btn btn-light" id="btn">XXL</button>
+            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 1 -->
+      <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel1">Order Form</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label>Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label>Mobile</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label for="address1" class="form-label">Address</label>
+                  <textarea class="form-control" id="address1" rows="3" required></textarea>
+                </div>
+                <div class="mb-3">
+                  <label for="city1" class="form-label">City</label>
+                  <input type="text" class="form-control" id="city1" required>
+                </div>
+                <div class="mb-3">
+                  <label for="pincode1" class="form-label">City Code</label>
+                  <input type="text" class="form-control" id="pincode1" required>
+                </div>
+                <button class="btn btn-secondary">Cancel</button>
+                <button type="button" class="btn btn-success confirm-btn">Purchase</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 2nd card end  -->
+
+
+
+      <!-- 3rd card -->
+      <div class="col-3 pt-3">
+        <div class="card" style="width: 18rem;">
+          <img src="https://assets.attrattivo.com/media/catalog/product/cache/87ebae00746dcb0def7e96316de0ebae/5/2/5206634868268_1.jpg"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Faux-fur lining quilted jacket - Black</h5>
+            <p class="card-text">Rs.7,350.00 PKR <del class="price">Rs.10,644.00</del> Sale</p>
+               <button class="btn btn-light" id="btn">M</button>
+           <button class="btn btn-light" id="btn">L</button>
+           <button class="btn btn-light" id="btn">XL</button>
+           <button class="btn btn-light" id="btn">XXL</button>
+            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 1 -->
+      <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel1">Order Form</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label>Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label>Mobile</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label for="address1" class="form-label">Address</label>
+                  <textarea class="form-control" id="address1" rows="3" required></textarea>
+                </div>
+                <div class="mb-3">
+                  <label for="city1" class="form-label">City</label>
+                  <input type="text" class="form-control" id="city1" required>
+                </div>
+                <div class="mb-3">
+                  <label for="pincode1" class="form-label">City Code</label>
+                  <input type="text" class="form-control" id="pincode1" required>
+                </div>
+                <button class="btn btn-secondary">Cancel</button>
+                <button type="button" class="btn btn-success confirm-btn">Purchase</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 3rd card end  -->
+
+
+      <!-- 4rth card -->
+      <div class="col-3 pt-3">
+        <div class="card" style="width: 18rem;">
+          <img
+            src="https://turbobrandsfactory.com/cdn/shop/files/1_2d534d83-fe08-4767-ae58-06f80035e3f1.jpg?crop=region&crop_height=2238&crop_left=0&crop_top=5&crop_width=1500&v=1753513789&width=600"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Turbo Cozy Imported Sherpa-Lined Hoodie</h5>
+            <p class="card-text">Rs.5,990.00 PKR <del class="price">Rs.8,644.00</del> Sale</p>
+           <button class="btn btn-light" id="btn">M</button>
+           <button class="btn btn-light" id="btn">L</button>
+           <button class="btn btn-light" id="btn">XL</button>
+           <button class="btn btn-light" id="btn">XXL</button>
+            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 1 -->
+      <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel1">Order Form</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+             <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label>Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label>Mobile</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label for="address1" class="form-label">Address</label>
+                  <textarea class="form-control" id="address1" rows="3" required></textarea>
+                </div>
+                <div class="mb-3">
+                  <label for="city1" class="form-label">City</label>
+                  <input type="text" class="form-control" id="city1" required>
+                </div>
+                <div class="mb-3">
+                  <label for="pincode1" class="form-label">City Code</label>
+                  <input type="text" class="form-control" id="pincode1" required>
+                </div>
+                <button class="btn btn-secondary">Cancel</button>
+                <button type="button" class="btn btn-success confirm-btn">Purchase</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 4rth card end  -->
+
+
+ <!-- 1st card -->
+      <div class="container">
+        <div class="row">
+      <div class="col-3 pt-3">
+        <div class="card" style="width: 18rem;">
+          <img
+            src="https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI211971190001_alternate10?$plpDeskRF$"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Trendify Brand - Symbol Women's Quilted</h5>
+            <p class="card-text">Rs.8,350.00 PKR <del class="price">Rs.11,999.00</del> Sale</p>
+               <button class="btn btn-light" id="btn">M</button>
+           <button class="btn btn-light" id="btn">L</button>
+           <button class="btn btn-light" id="btn">XL</button>
+           <button class="btn btn-light" id="btn">XXL</button>
+            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 1 -->
+      <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel1">Order Form</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label>Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label>Mobile</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label for="address1" class="form-label">Address</label>
+                  <textarea class="form-control" id="address1" rows="3" required></textarea>
+                </div>
+                <div class="mb-3">
+                  <label for="city1" class="form-label">City</label>
+                  <input type="text" class="form-control" id="city1" required>
+                </div>
+                <div class="mb-3">
+                  <label for="pincode1" class="form-label">City Code</label>
+                  <input type="text" class="form-control" id="pincode1" required>
+                </div>
+                <button class="btn btn-secondary">Cancel</button>
+                <button type="button" class="btn btn-success confirm-btn">Purchase</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 1st card end  -->
+
+
+
+      <!-- 2nd card -->
+      <div class="col-3 pt-3">
+        <div class="card" style="width: 18rem;">
+          <img
+            src="project pics/jckt.png"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Grey Hoodie Fall Fashion Outfit</h5>
+            <p class="card-text">Rs.7,350.00 PKR <del class="price">Rs.10,599.00</del> Sale</p>
+               <button class="btn btn-light" id="btn">M</button>
+           <button class="btn btn-light" id="btn">L</button>
+           <button class="btn btn-light" id="btn">XL</button>
+           <button class="btn btn-light" id="btn">XXL</button>
+            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 1 -->
+      <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel1">Order Form</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+             <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label>Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label>Mobile</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label for="address1" class="form-label">Address</label>
+                  <textarea class="form-control" id="address1" rows="3" required></textarea>
+                </div>
+                <div class="mb-3">
+                  <label for="city1" class="form-label">City</label>
+                  <input type="text" class="form-control" id="city1" required>
+                </div>
+                <div class="mb-3">
+                  <label for="pincode1" class="form-label">City Code</label>
+                  <input type="text" class="form-control" id="pincode1" required>
+                </div>
+                <button class="btn btn-secondary">Cancel</button>
+                <button type="button" class="btn btn-success confirm-btn">Purchase</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 2nd card end  -->
+
+
+
+      <!-- 3rd card -->
+      <div class="col-3 pt-3">
+        <div class="card" style="width: 18rem;">
+          <img
+            src="https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI211958932003_alternate10?$plpDeskRF$"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title"> Faux-fur lining quilted jacket - Black</h5>
+            <p class="card-text">Rs.5,350.00 PKR <del class="price">Rs.8,119.00</del> Sale</p>
+               <button class="btn btn-light" id="btn">M</button>
+           <button class="btn btn-light" id="btn">L</button>
+           <button class="btn btn-light" id="btn">XL</button>
+           <button class="btn btn-light" id="btn">XXL</button>
+            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 1 -->
+      <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel1">Order Form</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+             <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label>Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label>Mobile</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label for="address1" class="form-label">Address</label>
+                  <textarea class="form-control" id="address1" rows="3" required></textarea>
+                </div>
+                <div class="mb-3">
+                  <label for="city1" class="form-label">City</label>
+                  <input type="text" class="form-control" id="city1" required>
+                </div>
+                <div class="mb-3">
+                  <label for="pincode1" class="form-label">City Code</label>
+                  <input type="text" class="form-control" id="pincode1" required>
+                </div>
+                <button class="btn btn-secondary">Cancel</button>
+                <button type="button" class="btn btn-success confirm-btn">Purchase</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 3rd card end  -->
+
+
+      <!-- 4rth card -->
+      <div class="col-3 pt-3">
+        <div class="card" style="width: 18rem;">
+          <img
+            src="https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI211958932001_alternate10?$plpDeskRF$"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Buy Blue Sweatshirt & Hoodies for Women</h5>
+            <p class="card-text">Rs.4,990.00 PKR <del class="price">Rs.6,699.00</del> Sale</p>
+               <button class="btn btn-light" id="btn">M</button>
+           <button class="btn btn-light" id="btn">L</button>
+           <button class="btn btn-light" id="btn">XL</button>
+           <button class="btn btn-light" id="btn">XXL</button>
+            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 1 -->
+      <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel1">Order Form</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+             <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label>Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label>Mobile</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label for="address1" class="form-label">Address</label>
+                  <textarea class="form-control" id="address1" rows="3" required></textarea>
+                </div>
+                <div class="mb-3">
+                  <label for="city1" class="form-label">City</label>
+                  <input type="text" class="form-control" id="city1" required>
+                </div>
+                <div class="mb-3">
+                  <label for="pincode1" class="form-label">City Code</label>
+                  <input type="text" class="form-control" id="pincode1" required>
+                </div>
+                <button class="btn btn-secondary">Cancel</button>
+                <button type="button" class="btn btn-success confirm-btn">Purchase</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 4rth card end  -->
+
+
+
+
+
+
+  
+
+     <!-- footer start -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Brand / About -->
+    <div class="footer-col">
+      <h3 class="logo"><i class="fa-solid fa-shirt"></i> Trendify</h3>
+      <p>Your ultimate fashion destination — Style that speaks!</p>
+
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+      </div>
+      
+      <img src="logo.jpeg" alt="" id="flogo">
+
+    </div>
+ 
+
+
+
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h4><i class="fa-solid fa-link"></i> Quick Links</h4>
+      <ul>
+        <li><a href="#"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="#"><i class="fa-solid fa-fire-flame-curved"></i> New Arrivals</a></li>
+        <li><a href="#"><i class="fa-solid fa-star"></i> Trending</a></li>
+        <li><a href="#"><i class="fa-solid fa-tag"></i> Sale</a></li>
+      </ul>
+    </div>
+
+    <!-- Customer Service -->
+    <div class="footer-col">
+      <h4><i class="fa-solid fa-headset"></i> Customer Service</h4>
+      <ul>
+        <li><a href="#"><i class="fa-solid fa-phone"></i> Contact Us</a></li>
+        <li><a href="#"><i class="fa-solid fa-truck"></i> Order Tracking</a></li>
+        <li><a href="#"><i class="fa-solid fa-arrow-rotate-left"></i> Return Policy</a></li>
+        <li><a href="#"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-col">
+      <h4><i class="fa-solid fa-envelope-open-text"></i> Subscribe</h4>
+      <p>Get updates on latest fashion deals & trends</p>
+
+      <form class="newsletter">
+        <input type="email" placeholder="Enter your email">
+        <button type="submit">
+          <i class="fa-solid fa-paper-plane"></i> Subscribe
+        </button>
+      </form>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Trendify. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+ <script>
+    // Event delegation for all buttons with class "confirm-btn"
+    document.addEventListener("click", function (e) {
+      if (e.target && e.target.classList.contains("confirm-btn")) {
+        // alert show karo
+        alert("Wow! You Purchased Offer Successfully");
+
+        // Modal hide karna hai to ye kar do
+        var modalEl = e.target.closest('.modal');
+        if (modalEl) {
+          var modal = bootstrap.Modal.getInstance(modalEl);
+          if (modal) modal.hide();
+        }
+      }
+    });
+  </script>
+
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,183 @@
+  /* CSS Consolidated from original code and improved */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa; /* Light background for the page */
+        }
+        .navbar {
+            background-color: #000000 !important; /* Ensure black navbar */
+        }
+        #navbar:hover {
+            background-color: #dc3545; /* Bootstrap danger red */
+            border-radius: 5px;
+            transition: 0.5s ease;
+        }
+        #footer {
+            background-color: #212529; /* Dark footer background */
+            color: #ccc;
+        }
+        #footer a {
+            color: #aaa;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        #footer a:hover {
+            color: #fff;
+        }
+        .footer-bottom {
+            border-top: 1px solid #444;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+            font-size: 13px;
+            color: #aaa;
+        }
+
+
+        .dropdown-item:hover{
+  background-color: red;
+  color: white;
+}
+        .social-icons a {
+            color: #fff;
+            margin-right: 15px;
+            font-size: 20px;
+        }
+        .footer-heading {
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+        .card {
+            border-radius: 12px; /* Rounded corners for cards */
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+        .card:hover {
+            transform: translateY(-25px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        }
+        .card-img-top {
+            height: 250px; /* Fixed height for consistent image size */
+            object-fit: cover;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+        }
+        .navbar-brand img {
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+
+
+        #flogo{
+  height: 54%;
+  width: 54%;
+}
+
+
+   
+
+
+.footer {
+  background: black;
+  color: #ddd;
+  padding: 60px 20px ;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 40px;
+  margin-left: 0;
+  margin-right: 0;
+  padding-bottom: 7px;
+
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-col h3, 
+.footer-col h4 {
+  color: #fff;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-col p {
+  color: #bbb;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.footer-col ul li a:hover {
+  color: #ff4e88;
+}
+
+.social-icons a {
+  color: #fff;
+  font-size: 20px;
+  margin-right: 12px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ff4e88;
+}
+
+.newsletter input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+.newsletter button {
+  width: 100%;
+  padding: 10px;
+  background: #ff4e88;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.newsletter button:hover {
+  background: #ff2c6d;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 10px;
+  border-top: 1px solid #333;
+  padding-top: 30px;
+  font-size: 14px;
+  color: #aaa;
+}
